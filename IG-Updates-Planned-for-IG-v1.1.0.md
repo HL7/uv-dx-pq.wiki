@@ -1,1 +1,1 @@
-[] Replace MedicinalProductDefinition with ManufacturedItemDefinition
+[ ] Replace MedicinalProductDefinition with ManufacturedItemDefinition
